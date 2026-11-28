@@ -68,7 +68,7 @@ Tekan **Izinkan** pada jendela yang muncul. Setelah itu file HP bisa diakses lew
 **Langkah 7 (opsional) - Buat perintah singkat `giga`**
 
 ```bash
-echo "alias gs='python ~/gs/main.py'" >> ~/.bashrc
+echo "alias gs='python ~/gs/gs.py'" >> ~/.bashrc
 source ~/.bashrc
 ```
 
