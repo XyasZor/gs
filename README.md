@@ -52,7 +52,7 @@ cd gs
 **Langkah 5 - Jalankan**
 
 ```bash
-python main.py
+python gs.py
 ```
 
 **Langkah 6 (opsional) - Izinkan akses galeri dan file**
@@ -118,13 +118,13 @@ Tanda berhasil: di awal baris terminal muncul `(.venv)`.
 **Langkah 6 - Jalankan**
 
 ```bash
-python3 main.py
+python3 gs.py
 ```
 
 **Langkah 7 (opsional) - Buat perintah singkat `gs`**
 
 ```bash
-echo "alias gs='~/.venv/bin/python3 ~/gs/main.py'" >> ~/.bashrc
+echo "alias gs='~/.venv/bin/python3 ~/gs/gs.py'" >> ~/.bashrc
 source ~/.bashrc
 ```
 
@@ -154,9 +154,9 @@ Opsi saat menjalankan:
 | `--polos` | Tanpa warna |
 | `--bantuan` | Menampilkan bantuan singkat |
 
-Contoh: `python3 giga_osint.py --cepat`
+Contoh: `python3 gs.py --cepat`
 
-Jika sebuah fitur butuh tools tambahan, Giga OSINT akan bertanya **y/n** terlebih dahulu sebelum memasangnya. Data, tools, dan hasil pemindaian disimpan di folder `~/.giga_osint`.
+Jika sebuah fitur butuh tools tambahan, Giga OSINT akan bertanya **y/n** terlebih dahulu sebelum memasangnya. Data, tools, dan hasil pemindaian disimpan di folder `~/.gs`.
 
 ---
 
